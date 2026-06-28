@@ -1,0 +1,9 @@
+{
+  "name": "finance_app_harmony",
+  "version": "1.0.0",
+  "description": "Futures and options market app matching the Objective-C version.",
+  "main": "",
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}

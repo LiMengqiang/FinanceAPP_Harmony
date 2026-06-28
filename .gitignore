@@ -1,0 +1,15 @@
+.DS_Store
+*.log
+*.tmp
+
+# Harmony / DevEco Studio
+.idea/
+.hvigor/
+build/
+entry/build/
+oh_modules/
+entry/oh_modules/
+**/generated/
+
+# Local config
+local.properties
